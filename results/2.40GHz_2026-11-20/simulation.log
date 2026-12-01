@@ -1,0 +1,124 @@
+2026-11-20 15:37:47  INFO    ==== HFSS patch-antenna sweep: 2.40GHz_2026-11-20 ====
+2026-11-20 15:37:47  INFO    Target 2.4000 GHz | YIG er=15.00 tand=2.0e-04 h=0.635 mm | copper patch & ground
+2026-11-20 15:37:47  INFO    Analytic start: L=16.1348 mm W=22.0818 mm inset=7.1048 mm feed=0.3956 mm (R_edge 1440.0 ohm)
+2026-11-20 15:37:47  INFO    Grid: 35 designs (L x[0.94, 0.96, 0.98, 1.0, 1.02, 1.04, 1.06], inset x[0.8, 0.9, 1.0, 1.1, 1.2])
+2026-11-20 15:37:47  INFO    Solver: adaptive @ 2.4000 GHz, max 15 passes, target dS 0.020, interpolating sweep 1.800-3.000 GHz (401 pts), 4 cores
+2026-11-20 15:38:09  INFO    AEDT started and model built in 21.3 s
+2026-11-20 15:38:09  INFO    Design 01/35: L=15.1667 W=22.0818 inset=5.6838 mm
+2026-11-20 15:38:58  INFO        48.2 s | passes 11 | final dS 0.0167 | CONVERGED
+2026-11-20 15:38:58  INFO        f_r=2.5080 GHz  S11min=-7.36 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:38:58  INFO    Design 02/35: L=15.1667 W=22.0818 inset=6.3943 mm
+2026-11-20 15:39:38  INFO        39.9 s | passes 10 | final dS 0.0091 | CONVERGED
+2026-11-20 15:39:38  INFO        f_r=2.4960 GHz  S11min=-9.36 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:39:38  INFO    Design 03/35: L=15.1667 W=22.0818 inset=7.1048 mm
+2026-11-20 15:40:22  INFO        43.2 s | passes 10 | final dS 0.0117 | CONVERGED
+2026-11-20 15:40:22  INFO        f_r=2.4960 GHz  S11min=-15.49 dB  BW(-10dB)=9.0 MHz
+2026-11-20 15:40:22  INFO    Design 04/35: L=15.1667 W=22.0818 inset=7.8153 mm
+2026-11-20 15:41:03  INFO        40.0 s | passes 9 | final dS 0.0186 | CONVERGED
+2026-11-20 15:41:03  INFO        f_r=2.4870 GHz  S11min=-19.87 dB  BW(-10dB)=9.0 MHz
+2026-11-20 15:41:03  INFO    Design 05/35: L=15.1667 W=22.0818 inset=8.5257 mm
+2026-11-20 15:41:53  INFO        49.2 s | passes 10 | final dS 0.0031 | CONVERGED
+2026-11-20 15:41:53  INFO        f_r=2.4840 GHz  S11min=-7.29 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:41:53  INFO    Design 06/35: L=15.4894 W=22.0818 inset=5.6838 mm
+2026-11-20 15:42:54  INFO        60.2 s | passes 13 | final dS 0.0116 | CONVERGED
+2026-11-20 15:42:54  INFO        f_r=2.4660 GHz  S11min=-6.92 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:42:54  INFO    Design 07/35: L=15.4894 W=22.0818 inset=6.3943 mm
+2026-11-20 15:44:04  INFO        69.3 s | passes 14 | final dS 0.0061 | CONVERGED
+2026-11-20 15:44:04  INFO        f_r=2.4660 GHz  S11min=-9.47 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:44:04  INFO    Design 08/35: L=15.4894 W=22.0818 inset=7.1048 mm
+2026-11-20 15:45:00  INFO        55.6 s | passes 13 | final dS 0.0085 | CONVERGED
+2026-11-20 15:45:00  INFO        f_r=2.4600 GHz  S11min=-13.46 dB  BW(-10dB)=9.0 MHz
+2026-11-20 15:45:00  INFO    Design 09/35: L=15.4894 W=22.0818 inset=7.8153 mm
+2026-11-20 15:45:59  INFO        57.5 s | passes 13 | final dS 0.0129 | CONVERGED
+2026-11-20 15:45:59  INFO        f_r=2.4570 GHz  S11min=-30.05 dB  BW(-10dB)=9.0 MHz
+2026-11-20 15:45:59  INFO    Design 10/35: L=15.4894 W=22.0818 inset=8.5257 mm
+2026-11-20 15:47:14  INFO        74.8 s | passes 13 | final dS 0.0042 | CONVERGED
+2026-11-20 15:47:14  INFO        f_r=2.4540 GHz  S11min=-8.23 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:47:14  INFO    Design 11/35: L=15.8121 W=22.0818 inset=5.6838 mm
+2026-11-20 15:48:40  INFO        84.9 s | passes 15 | final dS 0.0383 | NOT CONVERGED (stopped at 15 passes)
+2026-11-20 15:48:40  INFO        f_r=2.4210 GHz  S11min=-6.59 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:48:40  INFO    Design 12/35: L=15.8121 W=22.0818 inset=6.3943 mm
+2026-11-20 15:49:05  INFO        23.8 s | passes 3 | final dS 0.0084 | CONVERGED
+2026-11-20 15:49:05  INFO        f_r=2.1720 GHz  S11min=-8.63 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:49:05  INFO    Design 13/35: L=15.8121 W=22.0818 inset=7.1048 mm
+2026-11-20 15:50:31  INFO        85.4 s | passes 15 | final dS 0.0285 | NOT CONVERGED (stopped at 15 passes)
+2026-11-20 15:50:31  INFO        f_r=2.4210 GHz  S11min=-12.55 dB  BW(-10dB)=6.0 MHz
+2026-11-20 15:50:31  INFO    Design 14/35: L=15.8121 W=22.0818 inset=7.8153 mm
+2026-11-20 15:52:12  INFO        100.5 s | passes 15 | final dS 0.0325 | NOT CONVERGED (stopped at 15 passes)
+2026-11-20 15:52:12  INFO        f_r=2.4180 GHz  S11min=-21.56 dB  BW(-10dB)=9.0 MHz
+2026-11-20 15:52:12  INFO    Design 15/35: L=15.8121 W=22.0818 inset=8.5257 mm
+2026-11-20 15:54:08  INFO        115.7 s | passes 15 | final dS 0.0596 | NOT CONVERGED (stopped at 15 passes)
+2026-11-20 15:54:08  INFO        f_r=2.4150 GHz  S11min=-9.82 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:54:08  INFO    Design 16/35: L=16.1348 W=22.0818 inset=5.6838 mm
+2026-11-20 15:55:38  INFO        88.5 s | passes 15 | final dS 0.0424 | NOT CONVERGED (stopped at 15 passes)
+2026-11-20 15:55:38  INFO        f_r=2.3760 GHz  S11min=-6.65 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:55:38  INFO    Design 17/35: L=16.1348 W=22.0818 inset=6.3943 mm
+2026-11-20 15:57:21  INFO        102.2 s | passes 15 | final dS 0.0404 | NOT CONVERGED (stopped at 15 passes)
+2026-11-20 15:57:21  INFO        f_r=2.3760 GHz  S11min=-8.69 dB  BW(-10dB)=0.0 MHz
+2026-11-20 15:57:21  INFO    Design 18/35: L=16.1348 W=22.0818 inset=7.1048 mm
+2026-11-20 15:58:07  INFO        45.3 s | passes 9 | final dS 0.0167 | CONVERGED
+2026-11-20 15:58:07  INFO        f_r=2.3190 GHz  S11min=-11.36 dB  BW(-10dB)=6.0 MHz
+2026-11-20 15:58:07  INFO    Design 19/35: L=16.1348 W=22.0818 inset=7.8153 mm
+2026-11-20 16:00:04  INFO        116.8 s | passes 15 | final dS 0.0346 | NOT CONVERGED (stopped at 15 passes)
+2026-11-20 16:00:04  INFO        f_r=2.3640 GHz  S11min=-27.81 dB  BW(-10dB)=6.0 MHz
+2026-11-20 16:00:04  INFO    Design 20/35: L=16.1348 W=22.0818 inset=8.5257 mm
+2026-11-20 16:00:58  INFO        53.3 s | passes 10 | final dS 0.0187 | CONVERGED
+2026-11-20 16:00:58  INFO        f_r=2.3070 GHz  S11min=-17.10 dB  BW(-10dB)=6.0 MHz
+2026-11-20 16:00:58  INFO    Design 21/35: L=16.4575 W=22.0818 inset=5.6838 mm
+2026-11-20 16:02:40  INFO        101.1 s | passes 14 | final dS 0.0195 | CONVERGED
+2026-11-20 16:02:40  INFO        f_r=2.3310 GHz  S11min=-6.49 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:02:40  INFO    Design 22/35: L=16.4575 W=22.0818 inset=6.3943 mm
+2026-11-20 16:03:36  INFO        54.8 s | passes 11 | final dS 0.0165 | CONVERGED
+2026-11-20 16:03:36  INFO        f_r=2.3130 GHz  S11min=-8.04 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:03:36  INFO    Design 23/35: L=16.4575 W=22.0818 inset=7.1048 mm
+2026-11-20 16:04:16  INFO        40.0 s | passes 9 | final dS 0.0059 | CONVERGED
+2026-11-20 16:04:16  INFO        f_r=2.2890 GHz  S11min=-10.46 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:04:16  INFO    Design 24/35: L=16.4575 W=22.0818 inset=7.8153 mm
+2026-11-20 16:05:13  INFO        55.5 s | passes 10 | final dS 0.0044 | CONVERGED
+2026-11-20 16:05:13  INFO        f_r=2.2890 GHz  S11min=-17.57 dB  BW(-10dB)=9.0 MHz
+2026-11-20 16:05:13  INFO    Design 25/35: L=16.4575 W=22.0818 inset=8.5257 mm
+2026-11-20 16:05:55  INFO        41.5 s | passes 8 | final dS 0.0142 | CONVERGED
+2026-11-20 16:05:55  INFO        f_r=2.2410 GHz  S11min=-21.68 dB  BW(-10dB)=6.0 MHz
+2026-11-20 16:05:55  INFO    Design 26/35: L=16.7802 W=22.0818 inset=5.6838 mm
+2026-11-20 16:06:36  INFO        40.2 s | passes 8 | final dS 0.0076 | CONVERGED
+2026-11-20 16:06:36  INFO        f_r=2.2530 GHz  S11min=-6.15 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:06:36  INFO    Design 27/35: L=16.7802 W=22.0818 inset=6.3943 mm
+2026-11-20 16:07:24  INFO        47.2 s | passes 10 | final dS 0.0050 | CONVERGED
+2026-11-20 16:07:24  INFO        f_r=2.2560 GHz  S11min=-7.36 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:07:24  INFO    Design 28/35: L=16.7802 W=22.0818 inset=7.1048 mm
+2026-11-20 16:08:01  INFO        36.0 s | passes 8 | final dS 0.0011 | CONVERGED
+2026-11-20 16:08:01  INFO        f_r=2.2320 GHz  S11min=-9.30 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:08:01  INFO    Design 29/35: L=16.7802 W=22.0818 inset=7.8153 mm
+2026-11-20 16:08:49  INFO        47.0 s | passes 9 | final dS 0.0160 | CONVERGED
+2026-11-20 16:08:49  INFO        f_r=2.2230 GHz  S11min=-14.02 dB  BW(-10dB)=6.0 MHz
+2026-11-20 16:08:49  INFO    Design 30/35: L=16.7802 W=22.0818 inset=8.5257 mm
+2026-11-20 16:09:58  INFO        68.5 s | passes 11 | final dS 0.0084 | CONVERGED
+2026-11-20 16:09:58  INFO        f_r=2.2380 GHz  S11min=-23.51 dB  BW(-10dB)=6.0 MHz
+2026-11-20 16:09:58  INFO    Design 31/35: L=17.1029 W=22.0818 inset=5.6838 mm
+2026-11-20 16:10:42  INFO        43.2 s | passes 8 | final dS 0.0061 | CONVERGED
+2026-11-20 16:10:42  INFO        f_r=2.1930 GHz  S11min=-5.78 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:10:42  INFO    Design 32/35: L=17.1029 W=22.0818 inset=6.3943 mm
+2026-11-20 16:11:22  INFO        39.4 s | passes 7 | final dS 0.0034 | CONVERGED
+2026-11-20 16:11:22  INFO        f_r=2.1750 GHz  S11min=-7.02 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:11:22  INFO    Design 33/35: L=17.1029 W=22.0818 inset=7.1048 mm
+2026-11-20 16:12:19  INFO        55.6 s | passes 10 | final dS 0.0018 | CONVERGED
+2026-11-20 16:12:19  INFO        f_r=2.1960 GHz  S11min=-8.91 dB  BW(-10dB)=0.0 MHz
+2026-11-20 16:12:19  INFO    Design 34/35: L=17.1029 W=22.0818 inset=7.8153 mm
+2026-11-20 16:13:30  INFO        70.5 s | passes 11 | final dS 0.0038 | CONVERGED
+2026-11-20 16:13:30  INFO        f_r=2.1930 GHz  S11min=-12.81 dB  BW(-10dB)=6.0 MHz
+2026-11-20 16:13:30  INFO    Design 35/35: L=17.1029 W=22.0818 inset=8.5257 mm
+2026-11-20 16:14:24  INFO        53.0 s | passes 9 | final dS 0.0156 | CONVERGED
+2026-11-20 16:14:24  INFO        f_r=2.1780 GHz  S11min=-24.83 dB  BW(-10dB)=6.0 MHz
+2026-11-20 16:14:24  INFO    Sweep done: 35/35 designs solved, total solve time 2147.8 s (61.4 s/design avg)
+2026-11-20 16:14:24  INFO    Winner: design #14  f_r=2.4180 GHz  S11min=-21.56 dB
+2026-11-20 16:14:24  INFO    Far-field solve of winner at f_r=2.4180 GHz ...
+2026-11-20 16:15:33  INFO        67.6 s | passes 15 | final dS 0.0985 | NOT CONVERGED / unknown
+2026-11-20 16:15:50  INFO    Saved winning_design.aedt (variables set to design #14)
+2026-11-20 16:15:51  INFO    ---- Analysis (analyze_results.py) ----
+2026-11-20 16:15:51  INFO    Ranked 35 designs; selected design #14: L=15.8121 mm, W=22.0818 mm, inset=7.8153 mm
+2026-11-20 16:15:51  INFO      f_r=2.4180 GHz (0.75 % from target), S11min=-21.56 dB, BW(-10dB)=9.0 MHz
+2026-11-20 16:15:51  INFO      Peak gain 3.64 dBi at theta=-1 deg, phi=0 deg (f=2.4180 GHz)
+2026-11-20 16:15:51  INFO    Wrote sweep_summary.csv, s11_return_loss.png, radiation_pattern.png/.csv
+2026-11-20 16:15:51  INFO    Total wall time 2283.5 s
+2026-11-20 16:15:51  INFO    Results: C:\Users\samil\Documents\Personal_Projects\hfss-patch-antenna-automation\results\2.40GHz_2026-11-20
+2026-12-01 14:41:00  INFO    NOTE: this folder was deleted and rebuilt on 2026-12-01. The CSV, plots and radiation files were regenerated from work/2.40GHz_2026-11-20 by analyze_results.py (identical results); winning_design.aedt was copied from work/2.40GHz_2026-11-20/patch_sweep.aedt; this log was restored from a copy of the original made on 2026-12-01.

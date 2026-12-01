@@ -1,0 +1,80 @@
+2026-12-01 13:21:26  INFO    ==== Tolerance study: 2.40GHz_2026-12-01_tolerance ====
+2026-12-01 13:21:26  INFO    Source run 2.40GHz_2026-11-20, design #14: L=15.8121 W=22.0818 inset=7.8153 mm, f_r=2.4180 GHz, S11min=-21.56 dB
+2026-12-01 13:21:26  INFO    Substrate YIG er=15.00 tand=2.0e-04 h=0.635 mm
+2026-12-01 13:21:26  INFO    Errors on L, W, inset: normal, sigma=0.0167 mm, clipped to +/-0.050 mm, seed 1
+2026-12-01 13:21:26  INFO    Pass rule: S11(f_spec) <= -10 dB, f_spec = f_r of the nominal copy | 20 copies + 1 nominal
+2026-12-01 13:21:26  INFO    Solver: sweep 2.3213-2.5147 GHz (401 pts), max 15 passes (min 5), target dS 0.020
+2026-12-01 13:21:51  INFO    nominal: dL=+0.0000 dW=+0.0000 dinset=+0.0000 mm
+2026-12-01 13:24:29  INFO        f_spec set to the nominal f_r = 2.4195 GHz
+2026-12-01 13:24:29  INFO        156.9 s | passes 15 | NOT CONVERGED | f_r=2.4195 GHz  S11(spec)=-36.92 dB  PASS
+2026-12-01 13:24:29  INFO    copy 01/20: dL=+0.0058 dW=+0.0137 dinset=+0.0055 mm
+2026-12-01 13:27:42  INFO        191.8 s | passes 15 | NOT CONVERGED | f_r=2.4175 GHz  S11(spec)=-18.28 dB  PASS
+2026-12-01 13:27:42  INFO    copy 02/20: dL=-0.0217 dW=+0.0151 dinset=+0.0074 mm
+2026-12-01 13:31:12  INFO        208.4 s | passes 15 | NOT CONVERGED | f_r=2.4224 GHz  S11(spec)=-14.76 dB  PASS
+2026-12-01 13:31:12  INFO    copy 03/20: dL=-0.0089 dW=+0.0097 dinset=+0.0061 mm
+2026-12-01 13:34:05  INFO        172.5 s | passes 15 | NOT CONVERGED | f_r=2.4209 GHz  S11(spec)=-21.52 dB  PASS
+2026-12-01 13:34:05  INFO    copy 04/20: dL=+0.0049 dW=+0.0005 dinset=+0.0091 mm
+2026-12-01 13:36:41  INFO        155.1 s | passes 15 | NOT CONVERGED | f_r=2.4180 GHz  S11(spec)=-20.11 dB  PASS
+2026-12-01 13:36:41  INFO    copy 05/20: dL=-0.0123 dW=-0.0027 dinset=-0.0080 mm
+2026-12-01 13:39:55  INFO        192.3 s | passes 15 | NOT CONVERGED | f_r=2.4209 GHz  S11(spec)=-19.40 dB  PASS
+2026-12-01 13:39:55  INFO    copy 06/20: dL=+0.0100 dW=+0.0007 dinset=-0.0049 mm
+2026-12-01 13:43:03  INFO        186.5 s | passes 15 | NOT CONVERGED | f_r=2.4170 GHz  S11(spec)=-15.90 dB  PASS
+2026-12-01 13:43:03  INFO    copy 07/20: dL=-0.0130 dW=-0.0043 dinset=+0.0001 mm
+2026-12-01 13:46:31  INFO        207.3 s | passes 15 | NOT CONVERGED | f_r=2.4204 GHz  S11(spec)=-24.78 dB  PASS
+2026-12-01 13:46:31  INFO    copy 08/20: dL=-0.0046 dW=+0.0216 dinset=+0.0168 mm
+2026-12-01 13:49:09  INFO        156.7 s | passes 15 | NOT CONVERGED | f_r=2.4165 GHz  S11(spec)=-15.04 dB  PASS
+2026-12-01 13:49:09  INFO    copy 09/20: dL=-0.0452 dW=-0.0315 dinset=-0.0029 mm
+2026-12-01 13:49:57  INFO        46.5 s | passes 7 | CONVERGED | f_r=2.3295 GHz  S11(spec)=-0.59 dB  FAIL
+2026-12-01 13:49:57  INFO    copy 10/20: dL=-0.0070 dW=+0.0036 dinset=+0.0036 mm
+2026-12-01 13:52:38  INFO        160.1 s | passes 15 | NOT CONVERGED | f_r=2.4185 GHz  S11(spec)=-23.73 dB  PASS
+2026-12-01 13:52:38  INFO    copy 11/20: dL=+0.0353 dW=-0.0185 dinset=-0.0063 mm
+2026-12-01 13:55:31  INFO        172.2 s | passes 15 | NOT CONVERGED | f_r=2.4132 GHz  S11(spec)=-8.85 dB  FAIL
+2026-12-01 13:55:31  INFO    copy 12/20: dL=+0.0340 dW=+0.0108 dinset=+0.0111 mm
+2026-12-01 13:56:22  INFO        49.3 s | passes 7 | CONVERGED | f_r=2.3343 GHz  S11(spec)=-0.60 dB  FAIL
+2026-12-01 13:56:22  INFO    copy 13/20: dL=-0.0086 dW=-0.0275 dinset=+0.0028 mm
+2026-12-01 13:59:09  INFO        165.7 s | passes 15 | NOT CONVERGED | f_r=2.4199 GHz  S11(spec)=-29.38 dB  PASS
+2026-12-01 13:59:09  INFO    copy 14/20: dL=+0.0018 dW=-0.0205 dinset=-0.0114 mm
+2026-12-01 14:02:16  INFO        186.1 s | passes 15 | NOT CONVERGED | f_r=2.4190 GHz  S11(spec)=-28.09 dB  PASS
+2026-12-01 14:02:16  INFO    copy 15/20: dL=-0.0012 dW=-0.0157 dinset=-0.0016 mm
+2026-12-01 14:05:27  INFO        190.1 s | passes 15 | NOT CONVERGED | f_r=2.4190 GHz  S11(spec)=-26.49 dB  PASS
+2026-12-01 14:05:27  INFO    copy 16/20: dL=+0.0016 dW=+0.0006 dinset=-0.0084 mm
+2026-12-01 14:08:44  INFO        196.1 s | passes 15 | NOT CONVERGED | f_r=2.4185 GHz  S11(spec)=-26.11 dB  PASS
+2026-12-01 14:08:44  INFO    copy 17/20: dL=+0.0099 dW=+0.0149 dinset=+0.0053 mm
+2026-12-01 14:11:32  INFO        166.7 s | passes 15 | NOT CONVERGED | f_r=2.4165 GHz  S11(spec)=-14.91 dB  PASS
+2026-12-01 14:11:32  INFO    copy 18/20: dL=-0.0136 dW=+0.0122 dinset=-0.0084 mm
+2026-12-01 14:14:19  INFO        165.3 s | passes 15 | NOT CONVERGED | f_r=2.4180 GHz  S11(spec)=-19.74 dB  PASS
+2026-12-01 14:14:19  INFO    copy 19/20: dL=+0.0147 dW=-0.0179 dinset=+0.0152 mm
+2026-12-01 14:14:57  INFO        37.8 s | passes 7 | CONVERGED | f_r=2.3358 GHz  S11(spec)=-0.64 dB  FAIL
+2026-12-01 14:14:57  INFO    copy 20/20: dL=-0.0003 dW=-0.0208 dinset=-0.0052 mm
+2026-12-01 14:17:04  INFO        125.6 s | passes 15 | NOT CONVERGED | f_r=2.4185 GHz  S11(spec)=-22.99 dB  PASS
+2026-12-01 14:17:23  INFO    ---- Results ----
+2026-12-01 14:17:23  INFO    Nominal re-solve f_r=2.4195 GHz vs 2.4180 GHz in the sweep (difference = mesh noise)
+2026-12-01 14:17:23  INFO    Yield: 16 / 20 copies pass = 80 % (standard error +/- 9 %)
+2026-12-01 14:17:23  INFO    f_r spread of copies: std 31.33 MHz, range -89.95 to 2.90 MHz
+2026-12-01 14:17:23  INFO    Sensitivity of f_r: L -70.1, W 992.6, inset -2002.2 MHz per mm
+2026-12-01 14:17:23  INFO    Converged: 3 / 20 copies | solve time 3289.0 s total, 156.6 s per copy
+2026-12-01 14:17:23  INFO    Total wall time 3357.4 s
+2026-12-01 14:17:23  INFO    Results: C:\Users\samil\Documents\Personal_Projects\hfss-patch-antenna-automation\results\2.40GHz_2026-12-01_tolerance
+2026-12-01 14:20:17  INFO    ==== Re-analysis of 2.40GHz_2026-12-01_tolerance (f_spec 2.4195 GHz, tol 0.050 mm) ====
+2026-12-01 14:20:18  INFO    ---- Results ----
+2026-12-01 14:20:18  INFO    Nominal re-solve f_r=2.4195 GHz vs 2.4180 GHz in the sweep (difference = mesh noise)
+2026-12-01 14:20:18  WARNING Suspect copy 9: f_r shift -90.0 MHz (passes 7, converged True) - likely a mesh artifact, excluded from the main yield
+2026-12-01 14:20:18  WARNING Suspect copy 12: f_r shift -85.1 MHz (passes 7, converged True) - likely a mesh artifact, excluded from the main yield
+2026-12-01 14:20:18  WARNING Suspect copy 19: f_r shift -83.7 MHz (passes 7, converged True) - likely a mesh artifact, excluded from the main yield
+2026-12-01 14:20:18  INFO    Yield (suspects excluded): 16 / 17 = 94 % (standard error +/- 6 %)
+2026-12-01 14:20:18  INFO    Yield (all copies):        16 / 20 = 80 % (standard error +/- 9 %)
+2026-12-01 14:20:18  INFO    f_r spread (suspects excluded): std 2.13 MHz, range -6.29 to 2.90 MHz
+2026-12-01 14:20:18  INFO    Sensitivity of f_r (suspects excluded): L -153.1, W -30.4, inset -2.6 MHz per mm
+2026-12-01 14:20:18  INFO    Converged: 3 / 20 copies | solve time 3289.0 s total, 156.6 s per copy
+2026-12-01 14:27:02  INFO    ==== Re-solving suspect copies [9, 12, 19] with min 10 passes ====
+2026-12-01 14:30:07  INFO        copy 9: f_r 2.3295 -> 2.4262 GHz | passes 15 | NOT CONVERGED
+2026-12-01 14:32:28  INFO        copy 12: f_r 2.3343 -> 2.4122 GHz | passes 15 | NOT CONVERGED
+2026-12-01 14:34:36  INFO        copy 19: f_r 2.3358 -> 2.4165 GHz | passes 15 | NOT CONVERGED
+2026-12-01 14:34:50  INFO    ==== Re-analysis of 2.40GHz_2026-12-01_tolerance (f_spec 2.4195 GHz, tol 0.050 mm) ====
+2026-12-01 14:34:50  INFO    ---- Results ----
+2026-12-01 14:34:50  INFO    Nominal re-solve f_r=2.4195 GHz vs 2.4180 GHz in the sweep (difference = mesh noise)
+2026-12-01 14:34:50  INFO    Yield (suspects excluded): 17 / 20 = 85 % (standard error +/- 8 %)
+2026-12-01 14:34:50  INFO    Yield (all copies):        17 / 20 = 85 % (standard error +/- 8 %)
+2026-12-01 14:34:50  INFO    f_r spread (suspects excluded): std 3.04 MHz, range -7.30 to 6.72 MHz
+2026-12-01 14:34:50  INFO    Sensitivity of f_r (suspects excluded): L -156.1, W -30.1, inset -7.3 MHz per mm
+2026-12-01 14:34:50  INFO    Converged: 0 / 20 copies | solve time 3578.0 s total, 170.4 s per copy

@@ -1,0 +1,5 @@
+# Python 3.10+ ; Ansys Electronics Desktop 2025 R2 (HFSS) must be installed separately.
+pyaedt>=1.10.0        # imported as ansys.aedt.core
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.9

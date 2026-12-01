@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Raw simulation workspace (full HFSS projects, Touchstone, convergence exports)
+work/
+
+# Ansys / AEDT temporary and results files
+*.aedtresults/
+*.aedt.lock
+*.lock
+*.aedt.auto
+*.asol
+*.semaphore
+*.pyaedt
+*.log.bak
+batchinfo.d/
+*.batchinfo/
+pyaedt*.log
+batch.log
+
+# Keep the curated winning project in each results run folder
+!results/**/winning_design.aedt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
